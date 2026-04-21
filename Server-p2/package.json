@@ -1,0 +1,12 @@
+{
+  "name": "server-p2",
+  "version": "1.0.0",
+  "description": "Lab 11 Part 2 - Public folder",
+  "main": "myapp-express.js",
+  "scripts": {
+    "start": "node myapp-express.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

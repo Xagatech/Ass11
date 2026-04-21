@@ -1,0 +1,12 @@
+{
+  "name": "server-p3",
+  "version": "1.0.0",
+  "description": "Lab 11 Part 3 - Simple system authentication",
+  "main": "myapp-express.js",
+  "scripts": {
+    "start": "node myapp-express.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

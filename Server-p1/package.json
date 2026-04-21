@@ -1,0 +1,12 @@
+{
+  "name": "server-p1",
+  "version": "1.0.0",
+  "description": "Lab 11 Part 1 - Simple server by Express.js",
+  "main": "myapp-express.js",
+  "scripts": {
+    "start": "node myapp-express.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
